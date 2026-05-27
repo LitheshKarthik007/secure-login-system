@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            SecureAuth
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">Home</a>
+            <a href="/logout">Logout</a>
+
+        </div>
+
+    </div>
+
+    <div class="main">
+
+        <div class="container">
+
+            <h1>Dashboard</h1>
+
+            <p>
+                Login Successful.
+            </p>
+
+            <a href="/logout">
+                <button>Logout</button>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
